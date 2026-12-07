@@ -54,16 +54,6 @@ npm run build        # static site in dist/ — host anywhere and point the QR c
 npm run build:single # one self-contained HTML file in dist-single/
 ```
 
-### Demo mode
-
-Add `#demo` (or `?demo`) to the URL and every minute of the challenge runs as one second, so a full 20-minute challenge
-finishes in 20 seconds. Useful for judges and testing.
-
-### Hosting for the QR code
-
-1. `npm run build`
-2. Drag the `dist` folder onto [Netlify Drop](https://app.netlify.com/drop) (or use GitHub Pages / Vercel).
-3. Generate a QR code from the URL you get. Re-deploy to the same site to keep the QR code working.
 
 ## Configure
 
